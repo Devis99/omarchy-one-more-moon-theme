@@ -1,0 +1,8 @@
+# cliamp theme - One More Moon
+# thpm:cliamp-use-native
+accent = "#55bcaa"
+bright_fg = "#f3eddb"
+fg = "#83908f"
+green = "#8ec9a0"
+yellow = "#dcc883"
+red = "#e8643c"

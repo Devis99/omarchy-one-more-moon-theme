@@ -1,0 +1,146 @@
+# One More Moon: verdigris moonlight on old leather, and a little fire.
+
+[bar]
+background       = "#1c1010"
+background-alpha = 1.0
+text = "#ccd6db"
+active           = "#efdfa6"
+scale-with-font  = true
+size-horizontal  = 26
+size-vertical    = 28
+
+[hyprland]
+active-border            = "rgb(55bcaa)"
+active-border-foreground = "rgb(55bcaa)"
+
+[controls]
+normal-color        = "#ccd6db"
+normal-fill-alpha   = 0.04
+normal-border       = "#83908f"
+normal-border-width = 1
+normal-border-alpha = 0.55
+
+hover-cursor-color        = "#f3eddb"
+hover-cursor-fill-alpha   = 0.08
+hover-cursor-border       = "#55bcaa"
+hover-cursor-border-width = 1
+hover-cursor-border-alpha = 0.78
+
+focus-color        = "#f3eddb"
+focus-fill-alpha   = 0.08
+focus-border       = "#55bcaa"
+focus-border-width = 1
+focus-border-alpha = 1.0
+
+selected-color        = "#ccd6db"
+selected-fill-alpha   = 0.16
+selected-border       = "#55bcaa"
+selected-border-width = 1
+selected-border-alpha = 1.0
+
+pressed-color = "#f3eddb"
+pressed-fill-alpha   = 0.18
+selection-color      = "#55bcaa"
+selection-fill-alpha = 0.16
+
+[spacing]
+scale           = 1.0
+scale-with-font = true
+
+[font]
+base-size = 12
+
+[popups]
+background       = "#1c1010"
+background-alpha = 1.0
+text             = "#ccd6db"
+border = "#6f7c80"
+border-alpha = 0.55
+border-width     = 1
+
+[tooltip]
+background       = "#1c1010"
+background-alpha = 1.0
+text             = "#ccd6db"
+border = "#6f7c80"
+border-alpha = 0.55
+border-width     = 1
+
+[notifications]
+background       = "#1c1010"
+background-alpha = 1.0
+text             = "#ccd6db"
+border = "#6f7c80"
+border-alpha = 0.55
+border-width     = 1
+countdown = "#eb9a58"
+
+[launcher]
+background                = "#1c1010"
+background-alpha = 1.0
+text                      = "#f3eddb"
+border = "#55bcaa"
+border-alpha = 0.9
+border-width              = 1
+scrim                     = "#150b0c"
+scrim-alpha               = 0.66
+selected-background = "#1c413a"
+selected-background-alpha = 1.0
+selected-text = "#f3eddb"
+selected-border           = "#55bcaa"
+selected-border-alpha     = 1.0
+selected-border-width = 0
+selected-border-width-left = 3
+
+[menu]
+background                = "#1c1010"
+background-alpha = 1.0
+text                      = "#f3eddb"
+border = "#55bcaa"
+border-alpha = 0.9
+border-width              = 1
+scrim                     = "#150b0c"
+scrim-alpha               = 0.66
+selected-background = "#1c413a"
+selected-background-alpha = 1.0
+selected-text = "#f3eddb"
+selected-border           = "#55bcaa"
+selected-border-alpha     = 1.0
+selected-border-width = 0
+selected-border-width-left = 3
+
+[polkit]
+background       = "#1c1010"
+background-alpha = 1.0
+text             = "#ccd6db"
+text-error       = "#e8643c"
+border = "#6f7c80"
+border-error     = "#e8643c"
+border-alpha = 0.55
+border-width     = 1
+scrim            = "#150b0c"
+scrim-alpha      = 0.66
+accent = "#55bcaa"
+
+[lock]
+background       = "#1c1010"
+background-alpha = 1.0
+text             = "#ccd6db"
+placeholder      = "#83908f"
+text-error       = "#e8643c"
+border = "#6f7c80"
+border-active    = "#55bcaa"
+border-error     = "#e8643c"
+border-alpha = 0.55
+border-width     = 1
+selection        = "#55bcaa"
+selection-alpha  = 0.82
+
+[image-picker]
+scrim                   = "#150b0c"
+scrim-alpha             = 0.58
+text                    = "#ccd6db"
+selected-border         = "#55bcaa"
+selected-border-alpha   = 0.92
+unselected-border       = "#83908f"
+unselected-border-alpha = 0.48

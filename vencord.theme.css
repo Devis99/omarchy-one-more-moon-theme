@@ -1,0 +1,108 @@
+/**
+ * @name One More Moon
+ * @description Old leather, verdigris moonlight and a little fire for Discord.
+ * @author Devis99
+ * @version 1.0.0
+ * @source https://github.com/refact0r/midnight-discord
+ */
+
+@import url("https://refact0r.github.io/midnight-discord/build/midnight.css");
+
+body {
+    --font: "JetBrainsMono Nerd Font";
+    --code-font: "JetBrainsMono Nerd Font";
+}
+
+:root {
+    --colors: on;
+    --text-0: #1c1010;
+    --text-1: #ccd6db;
+    --text-2: #ccd6db;
+    --text-3: #ccd6db;
+    --text-4: #dbe2e6;
+    --text-5: #dbe2e6;
+    --bg-1: #1c413a;
+    --bg-2: #352522;
+    --bg-3: #241615;
+    --bg-4: #1c1010;
+    --hover: #352522;
+    --active: #352522;
+    --active-2: #352522;
+    --message-hover: #352522;
+    --accent-new: #55bcaa;
+    --accent-1: #55bcaa;
+    --accent-2: #55bcaa;
+    --accent-3: #55bcaa;
+    --accent-4: #55bcaa;
+    --accent-5: #55bcaa;
+    --red-1: #e8643c;
+    --red-2: #e8643c;
+    --red-3: #e8643c;
+    --red-4: #e8643c;
+    --red-5: #e8643c;
+    --green-1: #8ec9a0;
+    --green-2: #8ec9a0;
+    --green-3: #8ec9a0;
+    --green-4: #8ec9a0;
+    --green-5: #8ec9a0;
+    --blue-1: #6ba6b4;
+    --blue-2: #6ba6b4;
+    --blue-3: #6ba6b4;
+    --blue-4: #6ba6b4;
+    --blue-5: #6ba6b4;
+    --yellow-1: #dcc883;
+    --yellow-2: #dcc883;
+    --yellow-3: #dcc883;
+    --yellow-4: #dcc883;
+    --yellow-5: #dcc883;
+    --purple-1: #cf9a88;
+    --purple-2: #cf9a88;
+    --purple-3: #cf9a88;
+    --purple-4: #cf9a88;
+    --purple-5: #cf9a88;
+    --button-outline-brand-background-hover: #352522;
+    --button-outline-brand-border-active: #55bcaa;
+    --control-brand-foreground-new: #55bcaa;
+    --control-secondary-background-active: #352522;
+    --control-critical-secondary-background-active: #352522;
+    --control-overlay-secondary-background-active: #352522;
+    --control-overlay-secondary-background-default: #352522;
+    --control-overlay-secondary-background-hover: #352522;
+    --redesign-button-active-background: #55bcaa;
+    --redesign-button-active-pressed-background: #55bcaa;
+    --redesign-button-active-text: #1c1010;
+    --redesign-button-danger-background: #e8643c;
+    --redesign-button-destructive-background: #e8643c;
+    --redesign-button-destructive-pressed-background: #e8643c;
+    --redesign-button-destructive-text: #1c1010;
+    --redesign-button-overlay-alpha-background: #352522;
+    --redesign-button-overlay-alpha-pressed-background: #352522;
+    --redesign-button-overlay-alpha-text: #f3eddb;
+    --redesign-button-positive-background: #55bcaa;
+    --redesign-button-premium-primary-pink-for-gradient: #55bcaa;
+    --redesign-button-premium-primary-pressed-background: #55bcaa;
+    --redesign-button-premium-primary-purple-for-gradient: #55bcaa;
+    --redesign-button-premium-primary-purple-for-gradient-2: #55bcaa;
+    --redesign-button-primary-alt-border: #55bcaa;
+    --redesign-button-primary-background: #55bcaa;
+    --redesign-button-primary-overlay-background: #352522;
+    --redesign-button-primary-overlay-pressed-background: #352522;
+    --redesign-button-primary-overlay-text: #f3eddb;
+    --redesign-button-primary-pressed-background: #55bcaa;
+    --redesign-button-primary-text: #1c1010;
+    --redesign-button-secondary-background: #352522;
+    --redesign-button-secondary-border: #55bcaa;
+    --redesign-button-secondary-overlay-background: #352522;
+    --redesign-button-secondary-overlay-pressed-background: #352522;
+    --redesign-button-secondary-overlay-text: #f3eddb;
+    --redesign-button-secondary-pressed-background: #352522;
+    --redesign-button-secondary-pressed-border: #55bcaa;
+    --redesign-button-secondary-text: #f3eddb;
+    --redesign-button-selected-background: #352522;
+    --redesign-button-selected-pressed-background: #352522;
+    --redesign-button-selected-text: #f3eddb;
+    --redesign-button-tertiary-background: #352522;
+    --redesign-button-tertiary-pressed-background: #352522;
+    --redesign-button-tertiary-pressed-text: #f3eddb;
+    --redesign-button-tertiary-text: #f3eddb;
+}
