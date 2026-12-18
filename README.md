@@ -10,7 +10,7 @@ Old silent films were black and white, then dyed by hand: one color for the nigh
 
 ## Install
 
-<pre><code>omarchy-theme-install https://github.com/Devis99/omarchy-one-more-moon-theme</code></pre>
+<pre><code>omarchy theme install https://github.com/Devis99/omarchy-one-more-moon-theme</code></pre>
 
 ## What's Included
 
@@ -65,4 +65,4 @@ This is a free fan project with no connection to Focus Features or the makers of
 
 ---
 
-<sub>Design notes: <a href="DESIGN.md">DESIGN.md</a> · Wallpaper sources and licences: <a href="backgrounds/SOURCES.md">backgrounds/SOURCES.md</a> · MIT License for the theme files; the pictures from the film Werwulf are not covered (see <a href="LICENSE">LICENSE</a>)</sub>
+<sub>Design notes: <a href="DESIGN.md">DESIGN.md</a> · Wallpaper sources and licences: <a href="SOURCES.md">SOURCES.md</a> · MIT License for the theme files; the pictures from the film Werwulf are not covered (see <a href="LICENSE">LICENSE</a>)</sub>
